@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 
 gem "rails-controller-testing"
-
+gem 'bcrypt', '~> 3.1.20'
 gem 'bootstrap-sass', '~> 3.4.1'
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem "rails", "~> 7.2.2", ">= 7.2.2.1"
